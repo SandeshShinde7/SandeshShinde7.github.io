@@ -81,7 +81,7 @@ async function account(login) {
       const list = await rest(`/repos/${login}/${r.name}/commits?per_page=4`)
       for (const c of list) {
         // Keep housekeeping about credentials out of a public feed.
-        if (/secret|.envb|password|api.?key|token|credential/i.test(c.commit.message)) continue
+        if (/secret|\.env\b|password|api.?key|token|credential/i.test(c.commit.message)) continue
         commits.push({
           repo: r.name,
           sha: c.sha.slice(0, 7),
