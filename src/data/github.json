@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T12:14:28.357Z",
+  "generatedAt": "2026-12-01T12:32:31.147Z",
   "accounts": [
     {
       "login": "SandeshShinde7",
       "url": "https://github.com/SandeshShinde7",
       "avatar": "https://avatars.githubusercontent.com/u/170705222?v=4",
-      "publicRepos": 20,
+      "publicRepos": 21,
       "since": "2024-05-24T06:38:13Z",
       "calendar": {
         "total": 14,
@@ -1482,6 +1482,15 @@
       },
       "repos": [
         {
+          "name": "SandeshShinde7.github.io",
+          "url": "https://github.com/SandeshShinde7/SandeshShinde7.github.io",
+          "description": "Portfolio of Sandesh Shinde - React + TypeScript, deployed to GitHub Pages by GitHub Actions",
+          "language": "TypeScript",
+          "stars": 0,
+          "pushedAt": "2026-12-01T12:28:30Z",
+          "homepage": "https://sandeshshinde7.github.io"
+        },
+        {
           "name": "Flashcard",
           "url": "https://github.com/SandeshShinde7/Flashcard",
           "description": "",
@@ -1592,6 +1601,13 @@
       ],
       "commits": [
         {
+          "repo": "SandeshShinde7.github.io",
+          "sha": "b828746",
+          "url": "https://github.com/SandeshShinde7/SandeshShinde7.github.io/commit/b828746d6ee95f402a0e5ca234dac56ed0aa2289",
+          "message": "feat: portfolio site with live GitHub activity and Pages CI/CD",
+          "date": "2026-12-01T12:16:53Z"
+        },
+        {
           "repo": "Flashcard",
           "sha": "c0c68e0",
           "url": "https://github.com/SandeshShinde7/Flashcard/commit/c0c68e09f02dcdcb95f79382fe90bb7acfcf12df",
@@ -1667,27 +1683,6 @@
           "url": "https://github.com/SandeshShinde7/data-analysis/commit/4127cfdc7a9d4b7e3ec0fb82d6699d4046790f58",
           "message": "Initial commit - ToDo CLI app with update feature",
           "date": "2025-09-23T06:35:01Z"
-        },
-        {
-          "repo": "news_scraper",
-          "sha": "a2cbd35",
-          "url": "https://github.com/SandeshShinde7/news_scraper/commit/a2cbd35985325e6956428a3b987e8ac40e1a4772",
-          "message": "first commit",
-          "date": "2025-09-26T08:05:48Z"
-        },
-        {
-          "repo": "news_scraper",
-          "sha": "4127cfd",
-          "url": "https://github.com/SandeshShinde7/news_scraper/commit/4127cfdc7a9d4b7e3ec0fb82d6699d4046790f58",
-          "message": "Initial commit - ToDo CLI app with update feature",
-          "date": "2025-09-23T06:35:01Z"
-        },
-        {
-          "repo": "news_scraper",
-          "sha": "01552f2",
-          "url": "https://github.com/SandeshShinde7/news_scraper/commit/01552f20e1be00931cfacbf49099dc2242cbad50",
-          "message": "Initial commit",
-          "date": "2025-09-22T13:05:32Z"
         }
       ]
     },

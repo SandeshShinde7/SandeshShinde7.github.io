@@ -52,6 +52,17 @@ export function Nav() {
           >
             <Icon name="github" className="size-5" />
           </a>
+          {profile.links.linkedin && (
+            <a
+              href={profile.links.linkedin}
+              target="_blank"
+              rel="noreferrer"
+              className="rounded-full p-2 text-ink-300 transition hover:bg-white/5 hover:text-white"
+              aria-label="LinkedIn profile"
+            >
+              <Icon name="linkedin" className="size-5" />
+            </a>
+          )}
           <button
             type="button"
             className="rounded-full p-2 text-ink-200 md:hidden"
@@ -118,6 +129,11 @@ export function Hero() {
             <ButtonLink href={profile.links.github} variant="ghost">
               <Icon name="github" /> GitHub
             </ButtonLink>
+            {profile.links.linkedin && (
+              <ButtonLink href={profile.links.linkedin} variant="ghost">
+                <Icon name="linkedin" /> LinkedIn
+              </ButtonLink>
+            )}
             {profile.links.resume && (
               <ButtonLink href={profile.links.resume} variant="ghost">
                 <Icon name="file" /> Résumé

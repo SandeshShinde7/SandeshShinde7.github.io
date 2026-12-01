@@ -15,7 +15,7 @@ export const profile = {
   links: {
     github: 'https://github.com/SandeshShinde7',
     githubWork: 'https://github.com/Sandeshshinde77',
-    linkedin: '', // e.g. 'https://www.linkedin.com/in/your-handle'
+    linkedin: 'https://www.linkedin.com/in/sandesh-shinde-ba180b330',
     email: '', // e.g. 'you@example.com'
     resume: '', // e.g. '/resume.pdf' (put the file in /public)
   },
