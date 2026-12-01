@@ -6,7 +6,7 @@
 export const profile = {
   name: 'Sandesh Shinde',
   initials: 'SS',
-  role: 'Full-Stack & AI Engineer',
+  role: 'AI Full Stack Developer',
   tagline:
     'I build AI-powered products end to end — LLM agents and RAG pipelines, typed React frontends, Node and Python services, and the cloud they run on.',
   location: '', // e.g. 'Pune, India'
@@ -67,7 +67,7 @@ export const experience: {
   stack: string[]
 }[] = [
   {
-    role: 'Full-Stack & AI Engineer',
+    role: 'AI Full Stack Developer',
     org: '', // add your company name here if you want it public
     period: 'Current',
     points: [
